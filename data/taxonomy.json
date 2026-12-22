@@ -21,7 +21,7 @@
   "express": ["express", "express.js", "expressjs"],
   "rest api": ["rest api", "restful api", "rest"],
   "graphql": ["graphql"],
-  "machine learning": ["machine learning", "ml"],
+  "machine learning": ["machine learning", "ml", "machine-learning"],
   "deep learning": ["deep learning", "dl"],
   "scikit-learn": ["scikit-learn", "sklearn"],
   "tensorflow": ["tensorflow", "tf"],
